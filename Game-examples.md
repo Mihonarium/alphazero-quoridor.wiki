@@ -2,7 +2,8 @@ After 126 iterations, I played against it and won twice. The first game I played
 
 Then, I changed the game display to one without board rotations, changed the MCTS settings, and played another game; this time, it **found a bug in the game rules**! on the following board, Player 1 can't win until Player 2 moves their piece:
 
-``` _ _ _ _ _
+```
+ _ _ _ _ _
 | | | | x2|
 xxxxxxxxx--
 | | | x x1|
